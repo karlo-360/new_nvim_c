@@ -1,7 +1,7 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
-vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
+vim.keymap.set("n", "<Esc>", "<cmd>noh<CR>")
 
 vim.keymap.set("n", "<C-d>", "<C-d>zz")
 vim.keymap.set("n", "<C-u>", "<C-u>zz")
@@ -17,16 +17,14 @@ vim.keymap.set("n", "J", "mzJ'z")
 vim.keymap.set("n", "n", "nzzzv")
 vim.keymap.set("n", "N", "Nzzzv")
 
-vim.keymap.set("x", "<leader>p", "\"_dP")
+vim.keymap.set("n", "<leader>;v", vim.cmd.Ex, { desc = "Directory"} )
 
---vim.keymap.set("n", "y", "\"+y")
---vim.keymap.set("n", "yy", "\"+y")
---vim.keymap.set("v", "y", "\"+y")
---vim.keymap.set("n", "<leader>Y", "\"+Y")
+vim.keymap.set("n", "<leader>w", "<cmd>set wrap!<CR>")
 
-vim.keymap.set("n", "gk", "gt")
-vim.keymap.set("n", "gj", "gT")
+-- remplazar sin cambiar lo que tenias copiado
+vim.keymap.set("x", "<leader>p", '"_dP', { desc = "Replace text" })
+vim.keymap.set("x", "<leader>a", "gas", { remap = true, desc = "align" })
 
-vim.keymap.set("n", "<leader>f", function()
-    vim.lsp.buf.format({ async = true })
-end, { desc = "Formatear buffer" })
+-- siguiete y anterior pestania
+-- vim.keymap.set("n", "gk", "gt")
+-- vim.keymap.set("n", "gj", "gT")

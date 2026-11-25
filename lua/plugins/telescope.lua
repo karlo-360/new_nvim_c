@@ -15,6 +15,6 @@ return {
         vim.keymap.set('n', '<leader>ps', builtin.live_grep, { desc = 'Telescope live grep' })
         vim.keymap.set('n', '<leader>pb', builtin.buffers, { desc = 'Telescope buffers' })
 	    vim.keymap.set('n', '<leader>ph', builtin.help_tags, { desc = 'Telescope help tags' })
-	    vim.keymap.set('n', '<leader>d', builtin.diagnostics, { desc = 'Telescope diagnostics' })
+	    vim.keymap.set('n', '<leader>pd', builtin.diagnostics, { desc = 'Telescope diagnostics' })
     end
 }

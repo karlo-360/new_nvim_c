@@ -1,4 +1,6 @@
 {
   "runtime.version": "LuaJIT",
-  "diagnostics.globals": ["love"]
+  "diagnostics.globals": ["love",
+        "Snacks",
+        "open_gitui"]
 }
