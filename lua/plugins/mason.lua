@@ -12,14 +12,14 @@ return {
 	},
 	keys = {
 		{
-			"<leader>gG",
+			"<leader>gU",
 			function()
 				require("config.gitui").open({ cwd = vim.fn.getcwd() })
 			end,
 			desc = "GitUI (cwd)",
 		},
 		{
-			"<leader>gg",
+			"<leader>gu",
 			function()
 				require("config.gitui").open({
 					cwd = Snacks.git.get_root() or vim.fn.getcwd(),

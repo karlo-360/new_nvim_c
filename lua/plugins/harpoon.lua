@@ -12,10 +12,10 @@ return {
             },
         })
 
-        vim.keymap.set("n", "<leader>a", function() harpoon:list():add() end)
-        vim.keymap.set("n", "<leader><leader>", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end)
+        vim.keymap.set("n", "<leader>a", function() harpoon:list():add() end, { desc = "add buff"})
+        vim.keymap.set("n", "<leader><leader>", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end, { desc = "harpoon menu"})
 
-        vim.keymap.set("n", "<leader>k", function() harpoon:list():prev() end)
-        vim.keymap.set("n", "<leader>j", function() harpoon:list():next() end)
+        vim.keymap.set("n", "K", function() harpoon:list():prev() end)
+        vim.keymap.set("n", "J", function() harpoon:list():next() end)
     end
 }

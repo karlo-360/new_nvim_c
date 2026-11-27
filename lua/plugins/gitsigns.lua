@@ -16,6 +16,10 @@ return {
                 buffer = bufnr,
                 desc = "Preview hunk"
             })
+            vim.keymap.set("n", "<leader>gl", gs.setqflist, {
+                buffer = bufnr,
+                desc = "Hunk list"
+            })
         end
     },
 }
