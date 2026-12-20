@@ -32,15 +32,19 @@ vim.cmd [[
   highlight NonText ctermbg=none
 ]]
 
-vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
-vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
+vim.api.nvim_set_hl(0, "NormalFloat", { link = "Pmenu" })
+vim.api.nvim_set_hl(0, "FloatBorder", { link = "Pmenu" })
 
 vim.diagnostic.config({
     signs = false,
     virtual_text = true,
     underline = true,
+    float = { border = 'rounded', max_width = 80, wrap = true },
 })
+
+vim.o.winborder = "rounded"
 
 vim.opt.clipboard = "unnamedplus"
 
 vim.g.netrw_sizestyle = "h"
+

@@ -5,5 +5,8 @@ return {
 	---@type snacks.Config
 	opts = {
 		terminal = {},
+        dashboard = {
+
+        }
 	},
 }

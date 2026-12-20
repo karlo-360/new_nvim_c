@@ -28,6 +28,8 @@ require("lazy").setup({
 	spec = {
 		-- import your plugins
 		{ import = "plugins" },
+		-- Va después del import para que su config gane el override.
+		require("omarchy_theme").spec(),
 	},
 	-- Configure any other settings here. See the documentation for more details.
 	-- colorscheme that will be used when installing plugins.
